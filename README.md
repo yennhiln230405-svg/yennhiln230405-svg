@@ -1,16 +1,32 @@
-## Hi there 👋
+Lê Ngọc Yến Nhi
+Java Backend Developer | Software Engineering Student
 
-<!--
-**yennhiln230405-svg/yennhiln230405-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+────────────────────────────
 
-Here are some ideas to get you started:
+Hi, I'm Yen Nhi 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Software Engineering @ FPT University
+💻 Java Backend Developer
+🌱 Learning Spring Boot & Backend Development
+
+────────────────────────────
+
+🛠️ Tech Stack
+
+Java | Spring Boot | Spring Security
+JPA | Hibernate | SQL Server |
+REST API | JWT | Git | GitHub
+
+────────────────────────────
+
+🚀 Featured Projects
+
+[ AutoWash Pro ]      [ User Management ]
+
+[ Certification ]
+
+────────────────────────────
+
+📫 Contact
+
+Email: yennhi.ln230405@gmail.com | GitHub: yennhiln230405-svg
